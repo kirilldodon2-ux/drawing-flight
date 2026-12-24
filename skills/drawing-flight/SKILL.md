@@ -1,7 +1,7 @@
 ---
 name: drawing-flight
 description: Turn one flat drawing into a finished video in which the camera flies through it in 3D. Use when someone has a drawing, sketch, painting, illustration, map, poster, child's picture, or a photo of a diagram and wants it animated, brought to life, turned into a reel, loop, parallax or fly-through, or explained as a camera tour. Works from the original pixels with Python, OpenCV and ffmpeg. No generated images, no neural models. Not for photographs of real scenes, talking faces, or making a new picture from text.
-license: MIT
+license: PolyForm-Noncommercial-1.0.0
 compatibility: Works with any coding agent that can run Python 3.9 or newer and look at images. Needs numpy, opencv-python and ffmpeg.
 metadata:
   author: Kirill Dodon

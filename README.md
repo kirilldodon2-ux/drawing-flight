@@ -6,6 +6,8 @@
 
 Your agent looks at the picture, decides what is near and what is far, and writes a short plan. The scripts cut the drawing into solid pieces, fly a camera between them and check the finished film. Every line and colour comes from your drawing. No generated images, no models to download, nothing leaves your computer.
 
+Free for personal use, study and teaching. For business or client work, [write to me](mailto:hello@dodon.one).
+
 ## Install
 
 ```sh
@@ -102,8 +104,8 @@ python3 -m unittest discover tests
 
 ## License
 
-[MIT](LICENSE) for the code, the documentation and the practice drawings.
+Free for personal use, study, teaching and noncommercial organizations: [PolyForm Noncommercial 1.0.0](LICENSE). It covers the code, the documentation and the practice drawings. Commercial use, for a business or for clients, needs a license from me: [hello@dodon.one](mailto:hello@dodon.one).
 
-The two Paint drawings, the crystal mountains and the road sign with a brain, belong to Kirill Dodon. They are here only to show the skill, and the MIT license does not cover them: [details](media/README.md).
+The two Paint drawings, the crystal mountains and the road sign with a brain, belong to Kirill Dodon. They are here only to show the skill, and the license above does not cover them: [details](media/README.md).
 
 Grown out of a 2026 reel by [Kirill Dodon](https://dodon.one/). Also from the same place: [Chalk It](https://github.com/kirilldodon2-ux/chalk-it), [Flip Cards](https://github.com/kirilldodon2-ux/dodon-flip-cards), [Morph Dock](https://github.com/kirilldodon2-ux/morph-dock).

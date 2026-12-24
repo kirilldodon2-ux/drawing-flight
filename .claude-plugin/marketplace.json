@@ -16,7 +16,7 @@
       },
       "homepage": "https://github.com/kirilldodon2-ux/drawing-flight",
       "repository": "https://github.com/kirilldodon2-ux/drawing-flight",
-      "license": "MIT",
+      "license": "PolyForm-Noncommercial-1.0.0",
       "keywords": ["drawing", "animation", "video", "parallax", "3d", "camera", "loop", "reel", "diagram", "opencv", "ffmpeg"],
       "source": "./",
       "category": "design"
