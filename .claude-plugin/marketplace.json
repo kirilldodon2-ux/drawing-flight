@@ -1,0 +1,25 @@
+{
+  "name": "drawing-flight",
+  "description": "Turn one flat drawing into a finished video in which the camera flies through it in 3D.",
+  "owner": {
+    "name": "Kirill Dodon",
+    "url": "https://dodon.one"
+  },
+  "plugins": [
+    {
+      "name": "drawing-flight",
+      "version": "1.0.0",
+      "description": "Turn one flat drawing into a finished video in which the camera flies through it in 3D.",
+      "author": {
+        "name": "Kirill Dodon",
+        "url": "https://dodon.one"
+      },
+      "homepage": "https://github.com/kirilldodon2-ux/drawing-flight",
+      "repository": "https://github.com/kirilldodon2-ux/drawing-flight",
+      "license": "MIT",
+      "keywords": ["drawing", "animation", "video", "parallax", "3d", "camera", "loop", "reel", "diagram", "opencv", "ffmpeg"],
+      "source": "./",
+      "category": "design"
+    }
+  ]
+}
