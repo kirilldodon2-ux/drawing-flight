@@ -46,24 +46,26 @@ The agent has to be able to run Python and to look at images.
 
 ## What it can fly through
 
-<p>
-<img src="media/mountains.webp" width="24%" alt="Flight between crystal mountains, through a falling star that bursts into pieces.">
-<img src="media/sign.webp" width="24%" alt="A road sign with a crossed-out brain: the bar comes loose, the brain flies out, the sign opens like a door.">
-<img src="media/diagram.webp" width="50%" alt="A tour over a diagram of the water cycle, from card to card.">
-</p>
+Every clip starts as the flat drawing itself. All but the watercolour fly back into it and go round without a seam.
 
-![Eight drawings, each with four moments of its flight.](media/drawings.png)
-
-| Drawing | Flight |
-| --- | --- |
-| Pen sketch | down the street, over the roofs, the moon swings open |
-| Paint art: mountains | between the peaks, past the crystals, through a bursting star |
-| Paint art: road sign | the bar comes loose, the brain breaks out, the sign opens like a door |
-| Child's picture | the tree shakes, apples drop, in through the front door |
-| Line map | ride the red line like a train, drop through the station |
-| Flat poster | skim the waves, the boat leaps, dive through the sun |
-| Watercolour | a slow rise over four ridges at first light |
-| Photo of a diagram | straightened, then a tour from card to card, words stay readable |
+<table>
+<tr>
+<td align="center" valign="top" width="50%"><img src="media/drawing-flight.webp" width="220" alt="The pen town: past the street lamp, over the roofs, through the moon."><br><b>Pen sketch</b><br>down the street, over the roofs, out through the moon</td>
+<td align="center" valign="top" width="50%"><img src="media/watercolour.webp" width="400" alt="A slow rise over four painted ridges."><br><b>Watercolour</b><br>a slow rise over four ridges at first light</td>
+</tr>
+<tr>
+<td align="center" valign="top" width="50%"><img src="media/crayon.webp" width="272" alt="A child's crayon house: the tree shakes, the camera goes in through the front door."><br><b>Child's picture</b><br>the tree shakes, apples drop, in through the front door</td>
+<td align="center" valign="top" width="50%"><img src="media/poster.webp" width="191" alt="A flat poster of the sea: a boat leaps over the waves, the camera dives through the sun."><br><b>Flat poster</b><br>skim the waves, the boat leaps, dive through the sun</td>
+</tr>
+<tr>
+<td align="center" valign="top" width="50%"><img src="media/mountains.webp" width="240" alt="Flight between crystal mountains, through a falling star that bursts into pieces."><br><b>Paint art: mountains</b><br>between the peaks, past the crystals, through a bursting star</td>
+<td align="center" valign="top" width="50%"><img src="media/sign.webp" width="240" alt="A road sign with a crossed-out brain: the bar comes loose, the brain flies out, the sign opens like a door."><br><b>Paint art: road sign</b><br>the bar comes loose, the brain breaks out, the sign opens like a door</td>
+</tr>
+<tr>
+<td align="center" valign="top" width="50%"><img src="media/diagram.webp" width="400" alt="A tour over a diagram of the water cycle, from card to card."><br><b>Photo of a diagram</b><br>straightened, then a tour from card to card, words stay readable</td>
+<td align="center" valign="top" width="50%"><img src="media/map.webp" width="400" alt="A ride along the red line of a metro map, down through a station."><br><b>Line map</b><br>ride the red line like a train, drop through the station</td>
+</tr>
+</table>
 
 9:16, 16:9, 1:1 or any other size, 60 frames per second, real motion blur, loops without a seam.
 
